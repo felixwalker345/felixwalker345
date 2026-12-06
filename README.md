@@ -1,16 +1,35 @@
-## Hi there 👋
+# Felix Walker
 
-<!--
-**felixwalker345/felixwalker345** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a BSc (Hons) Biochemistry student at the University of Glasgow, focusing on computational biology, bioinformatics, and genomics. Alongside my scientific research, I am a professional bagpiper, a native Scottish Gaelic speaker, and an independent writer.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Research and Computational Biology
+
+* **Syrinx:** A nine-stage computational pipeline applying genomic sequence-analysis methods to birdsong encoded as symbolic sequence data. Built in Python, integrating BirdNET segmentation, HDBSCAN vocabulary clustering, and MRM/PGLS inference.
+* **lorg:** A bioinformatics toolkit of over 100 utilities spanning conservation genomics, CRISPR engineering, ancient DNA processing, and de-extinction modelling.
+* **Wet Lab and Core Skills:** PCR amplification, DNA barcoding (COI sequence analysis), nucleic acid extraction, and sequence alignment (BLAST). Completed the full Rosalind bioinformatics problem set.
+
+### Tech Stack and Skills
+
+* **Languages and Tools:** Python, R
+* **Bioinformatics:** Sequence analysis, DNA damage modelling, pipeline development, de-extinction work
+* **Certifications:** NIH Principles and Practice of Clinical Research | ICH-GCP E6(R2) | EMBL-EBI Introductory Bioinformatics
+
+---
+
+### Open Source Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [**Syrinx**](https://github.com/felixwalker345) | Avian Vocalisation Evolution Pipeline (Phylloscopus and Willow Warblers) | Python |
+| [**lorg**](https://github.com/felixwalker345) | Computational Biology Toolkit for CRISPR, aDNA, and De-extinction Scopes | Python |
+
+---
+
+### Writing and Publications
+
+* **Scientific Writing:** *Walker, F. (2026). Symbolic Sequence Analysis of Birdsong: A Methodological Framework for Phylloscopus and the UK Willow Warbler.* Stage 1 Registered Report, OSF.
+* **The Biome:** Founder and Editor of [thebiome.cc](https://thebiome.cc), an independent biology publication featuring long-form scientific exploration.
+
+---

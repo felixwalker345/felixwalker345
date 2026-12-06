@@ -22,8 +22,8 @@ I am a BSc (Hons) Biochemistry student at the University of Glasgow, focusing on
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Syrinx**](https://github.com/felixwalker345) | Avian Vocalisation Evolution Pipeline (Phylloscopus and Willow Warblers) | Python |
-| [**lorg**](https://github.com/felixwalker345) | Computational Biology Toolkit for CRISPR, aDNA, and De-extinction Scopes | Python |
+| [**Syrinx**](https://github.com/felixwalker345/syrinx) | Avian Vocalisation Evolution Pipeline (Phylloscopus and Willow Warblers) | Python |
+| [**lorg**](https://github.com/felixwalker345/lorg) | Computational Biology Toolkit for CRISPR, aDNA, and De-extinction Scopes | Python |
 
 ---
 

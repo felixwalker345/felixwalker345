@@ -2,6 +2,8 @@
 
 I am a BSc (Hons) Biochemistry student at the University of Glasgow, focusing on computational biology, bioinformatics, and genomics. Alongside my scientific research, I am a professional bagpiper, a native Scottish Gaelic speaker, and an independent writer.
 
+Website: [felixgwalker.com](https://felixgwalker.com)
+
 ---
 
 ### Research and Computational Biology
